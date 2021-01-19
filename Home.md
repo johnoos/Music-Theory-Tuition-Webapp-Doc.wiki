@@ -1,6 +1,7 @@
 INTRO
 - this repo contains a wiki only - no code
 
+
 PIM
 - backedup folder (to drive.google.com)
 - use of backup and sync app - ONLY backedup folder
