@@ -1,6 +1,5 @@
 INTRO
-- this documentation is located at github.com/johnoos/it-revit-docn
-- main headings (organised by time line)
+- this repo contains a wiki only - no code
 
 PIM
 - backedup folder (to drive.google.com)
