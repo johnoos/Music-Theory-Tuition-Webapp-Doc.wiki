@@ -1,6 +1,6 @@
 INTRO
-this documentation is located at github.com/johnoos/it-revit-docn
-main headings (organised by time line)
+- this documentation is located at github.com/johnoos/it-revit-docn
+- main headings (organised by time line)
 
 PIM
 - backedup folder (to drive.google.com)
