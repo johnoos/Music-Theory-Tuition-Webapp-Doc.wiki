@@ -1,1 +1,1 @@
-Welcome to the Music-Theory-Tuition-Webapp-Doc wiki!
+This wiki documents the Music Theory Tuition Webapp
