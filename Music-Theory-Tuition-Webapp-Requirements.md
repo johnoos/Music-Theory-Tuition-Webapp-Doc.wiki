@@ -1,0 +1,3 @@
+The COVID-19 pandemic has reduced the disposable income of many families and students, and extravagant marketing expenses are out of the question. The web application is the primary marketing tool for music theory tuition and should be cost-effective. Its purpose is to describe the online and other music theory tuition offerings, present prices, contact details, and credentials of the tutors, John and Candy Oosthuizen. Pre-school theory, theory at grade 1-8 levels, and adult beginners are targeted, as well as guitar students up to grade 4. 
+
+Over seventy people have been identified to assist with 'spreading the word'. An initial email will be sent to them with links to the marketing app and a simple Facebook page with contact info and a link to the web app.
