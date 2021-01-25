@@ -1,3 +1,6 @@
+## Creating the React.js App
+[Creating the Webapp](https://github.com/facebook/create-react-app/blob/master/packages/cra-template/template/README.md)
+
 ## Coding
 The Visual Studio Code Interactive Development Environment (IDE). 
 The folder at the repository (repo) level should be opend in the IDE for the built-in git support to work properly. I normally  
@@ -14,7 +17,7 @@ Appendix A below shows the required git commands. See Appendix B for more inform
    - creates a deployable file like a war file
    
 ## Deploying
-[More on deploying](bit.ly/CRA-deploy)  
+[More on deploying](https://github.com/facebook/create-react-app/blob/master/packages/cra-template/template/README.md)  
 
 - google cloud procedure / commands
    - picks up the deployable file and puts it in the cloud
