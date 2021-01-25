@@ -14,8 +14,10 @@ Appendix A below shows the required git commands. See Appendix B for more inform
    - creates a deployable file like a war file
    
 ## Deploying
+[More on deploying](bit.ly/CRA-deploy)  
+
 - google cloud procedure / commands
    - picks up the deployable file and puts it in the cloud
-   - get more from (console.?)cloud.google.com
-[More on deploying](bit.ly/CRA-deploy)
+   - get more from (console.?)cloud.google.com  
+
 
