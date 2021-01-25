@@ -10,11 +10,12 @@ whenever any of the underlying files change through performing a 'save' in the I
 Appendix A below shows the required git commands. See Appendix B for more information on the npm commands.
 
 ## Building
-- npm build (get more from w3schools npm tutorial)
+- npm run build (get more from w3schools npm tutorial)
    - creates a deployable file like a war file
    
 ## Deploying
 - google cloud procedure / commands
    - picks up the deployable file and puts it in the cloud
    - get more from (console.?)cloud.google.com
+[More on deploying](bit.ly/CRA-deploy)
 
