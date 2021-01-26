@@ -12,10 +12,6 @@ Using the above url:
 
 1. Close the CLI window and open a new one to update the PATH, now with gcloud in it. 
 
-1. Make the web app the current directory and run gcloud init.
+1. Make the web app the current directory and run 'npm run build'. Move the build directory and app.yaml file to a temporary deployment workspace and make it the current directory. See the docn repo for its contents - alternatively, see the url with the 5 steps above.
 
-1. Go to the web app directory and delete all except build directory.
-
-1. Add the app.yaml file - see the docn repo for its contents (alternatively, see the url with the 5 steps above).
-
-1. From the webapp directory, run gcloud app deploy.
+1. run 'gcloud init', then 'gcloud app deploy' while in the temporary deployment workspace.
