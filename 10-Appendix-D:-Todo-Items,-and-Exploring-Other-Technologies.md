@@ -1,5 +1,6 @@
 ## Todo Items
 
+* ability to zoom into music levels image and certificates??
 * Make all spacing relative
 * App short name on browser tabs and (more importantly) the Facebook post (see SociaMediaButtons web content?)
 * 2 new use cases
