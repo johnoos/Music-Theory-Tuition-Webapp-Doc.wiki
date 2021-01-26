@@ -1,8 +1,10 @@
-For a new react.js web app:
+1. Install Node.js on MAC using homebrew or yarn, e.g. 'brew install node'. Refer to https://nodejs.org/en/download/package-manager/
 
-1. bootstrap -> create-react-app
+1. Install the create-react-app node module with 'npm install -g create-react-app'.
 
-1. npm init
+1. Create my-react-app with 'npx create-react-app <my-react-app>. Refer to https://create-react-app.dev/docs/getting-started 
+
+1. Go to the web app directory and issue 'npm init'. This is only required after initial installation. (This sets up package.json??)
 
 1. Be sure to insert all node-module dependencies into package.json during development.
 
