@@ -4,7 +4,7 @@ Using the above url:
 
 1. Delete any older projects (and other resources?). 
 
-1. Create project in gcloud (make a note of it) -> https://console.cloud.google.com/appengine/start?project=jo-music-theory-v091&folder&organizationId
+1. Create project in gcloud (make a note of the project-ID) -> https://console.cloud.google.com/appengine/start?project=jo-music-theory-v091&folder&organizationId
 
 1. Create a google app in it (see instructions in the above url).
 
