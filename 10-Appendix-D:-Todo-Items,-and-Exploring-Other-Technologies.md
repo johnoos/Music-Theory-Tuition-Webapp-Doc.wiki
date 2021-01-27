@@ -17,7 +17,7 @@
 * React App -> Music Theory
 * Feeling of 'fun' and 'easy learning'
 * Invest in 2 headsets with mics, and possibly webcams with lights
-* Possibly adjust prices to be market related - see 
+* Possibly adjust prices to be market related - see superprof.co.za - R425
 * MUCH more colour
 * SEO - keywords and repetitions - read up
 * remove bank details & use PAYPAL when the time comes
