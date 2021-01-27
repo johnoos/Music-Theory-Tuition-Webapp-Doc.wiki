@@ -1,10 +1,12 @@
 ## Todo Items
 
+* TEST ON MOBILE (or do a separate thing - react native??
 * Lengthen the bottom pic to run across the entire viewport
 * Fix the title so it doesn't cut off.
 * Remove personal info from CVs
 * Total cost at a glance (hourly, workbooks, exams), and exam dates/frequency
 * Consider Facebook page and Facebook store page for direct sales there (instead of only a post button)
+* Informally quote references
 * Put offering, fees, website, fb page on a single page on Instagram
 * See https://www.superprof.co.za/lessons/music-theory/online/ for use of colour, pics, dropdowns, etc
 * Photos
