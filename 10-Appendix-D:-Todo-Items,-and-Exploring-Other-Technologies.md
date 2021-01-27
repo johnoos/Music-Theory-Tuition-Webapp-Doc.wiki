@@ -1,13 +1,23 @@
 ## Todo Items
 
-* Consider Facebook page and Facebook store page for direct sales there (instead of only a post button
+* Consider Facebook page and Facebook store page for direct sales there (instead of only a post button)
+* Put offering, fees, website, fb page on a single page on Instagram
+* Photos
+  * Better photos of ourselves
+  * Some music instruments, notation marks etc as backgrounds
+  * Image on bottom part of Brenda book
+  * Us at our instruments, and/or some of our students / prospective students..
+  * Business card photo (similar to Instagram page?)
+* Two posters
+  * One for conserve / school noticeboards
+  * One for preschool / primary school noticeboards
 * Theory is a boring subject - the website can't ALSO be boring! Brighten it up with colour and informal language
 * React App -> Music Theory
 * Feeling of 'fun' and 'easy learning'
 * Invest in 2 headsets with mics, and possibly webcams with lights
 * Possibly adjust prices to be market related - see 
 * MUCH more colour
-* SEO - keywords and repititions - read up
+* SEO - keywords and repetitions - read up
 * remove bank details & use PAYPAL when the time comes
 * Go more for the international market (exchange rate etc)
 * Seriously consider Facebook (local) and Instagram (international) ads - on click, take to website (and show email?)
