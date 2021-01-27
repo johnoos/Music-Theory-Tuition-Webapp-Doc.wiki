@@ -1,5 +1,7 @@
 ## Todo Items
 
+* Skill up in gimp, audacity and davinci resolve
+* Look into calendly.com
 * TEST ON MOBILE (or do a separate thing - react native??
 * Lengthen the bottom pic to run across the entire viewport
 * Fix the title so it doesn't cut off.
