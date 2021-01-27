@@ -1,6 +1,18 @@
 ## Todo Items
 
-* ability to zoom into music levels image and certificates??
+* Theory is a boring subject - the website can't ALSO be boring! Brighten it up with colour and informal language
+* React App -> Music Theory
+* Feeling of 'fun' and 'easy learning'
+* Invest in 2 headsets with mics, and possibly webcams with lights
+* Possibly adjust prices to be market related - see 
+* MUCH more colour
+* SEO - keywords and repititions - read up
+* remove bank details & use PAYPAL when the time comes
+* Go more for the international market (exchange rate etc)
+* Seriously consider Facebook (local) and Instagram (international) ads - on click, take to website (and show email?)
+* Give business times for tuition and enquiries (for other time zones)
+* Ability to zoom into music levels image and certificates??
+-----
 * Make all spacing relative
 * App short name on browser tabs and (more importantly) the Facebook post (see SociaMediaButtons web content?)
 * 2 new use cases
