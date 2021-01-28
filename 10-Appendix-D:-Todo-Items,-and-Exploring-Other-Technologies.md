@@ -47,6 +47,7 @@
   * MUSIC-WEBSITE-DOC - not in build - certificates and CVs (via brackup&sync / drive / share url / bitly)
 * Check out slack for tutoring collab - option for homework docs, hand-outs to individual and collective students, IM, build-up of IP!!
 * Romantic music characteristics??
+* add interrupted cadence
 * Point to websites website (when it exists!!)
 
 ## Other Technologies
