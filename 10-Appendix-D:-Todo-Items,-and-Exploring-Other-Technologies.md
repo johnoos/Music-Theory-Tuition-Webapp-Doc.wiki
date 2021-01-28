@@ -1,5 +1,6 @@
 ## Todo Items
 
+* Find overseas platforms to register on for music theory tuition
 * Skill up in gimp, audacity and davinci resolve
 * Look into calendly.com
 * get 1) facebook page & 2) website out there (Louis se 3 kinders - sien whatsapp) - sien ok lys van omtrent 60 name (op trello?)
