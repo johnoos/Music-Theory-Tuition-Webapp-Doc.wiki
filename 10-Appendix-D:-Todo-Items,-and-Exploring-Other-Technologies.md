@@ -2,6 +2,7 @@
 
 * Skill up in gimp, audacity and davinci resolve
 * Look into calendly.com
+* get 1) facebook page & 2) website out there (Louis se 3 kinders - sien whatsapp) - sien ok lys van omtrent 60 name (op trello?)
 * TEST ON MOBILE (or do a separate thing - react native??
 * Lengthen the bottom pic to run across the entire viewport
 * Fix the title so it doesn't cut off.
